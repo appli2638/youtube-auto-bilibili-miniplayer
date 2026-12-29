@@ -9,8 +9,8 @@
 // @grant        none
 // @run-at       document-end
 // @license      MIT
-// @downloadURL  https://github.com/appli2638/youtube-auto-bilibili-miniplayer
-// @updateURL    https://github.com/appli2638/youtube-auto-bilibili-miniplayer
+// @downloadURL  https://github.com/appli2638/youtube-auto-bilibili-miniplayer/raw/refs/heads/main/youtube-pip.user.js
+// @updateURL    https://github.com/appli2638/youtube-auto-bilibili-miniplayer/raw/refs/heads/main/youtube-pip.user.js
 // ==/UserScript==
 
 (function() {
