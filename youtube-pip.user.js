@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         YouTube 捲動自動浮動小窗 (v5.22 可拖曳 + 圖層與高度完美修復版)
 // @namespace    http://tampermonkey.net/
-// @version      5.22
+// @version      5.23
 // @description  基於 5.16 Final 核心。修復導覽列與選單圖層、隱藏深色模式微光黑框、動態鎖定原位高度防塌陷，並支援左鍵拖曳至網頁任意位置
 // @author       AI Assistant
 // @match        https://*.youtube.com/watch*
@@ -38,7 +38,7 @@
     let activePipPlayer = null;
 
     const style = document.createElement('style');
-    style.innerHTML = `
+    style.textContent = `
 /* 1. 浮動小窗大容器 */
 .force-bili-pip {
     position: fixed !important;
